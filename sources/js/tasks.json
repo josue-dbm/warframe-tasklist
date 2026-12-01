@@ -605,7 +605,7 @@
         },
         {
             "id": "other_grandmother_tokens",
-            "title": "Réparer la Famille",
+            "title": "Réunir la Famille",
             "text": "Acheter des Jetons de la Famille auprès de Grand-Mère.",
             "icon": "syndicates/IconEntrati.png",
             "location": "Necralisk, Deimos",
@@ -635,7 +635,7 @@
         },
         {
             "id": "other_glast",
-            "title": "Armes à Principe",
+            "title": "Armes Tenet",
             "text": "Vérifier la boutique d'Ergo Glast pour de bons bonus de valence.",
             "icon": "ErgoGlast.png",
             "location": "N'importe quel Relais",
