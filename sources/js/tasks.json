@@ -2,178 +2,178 @@
     "daily": [
         {
             "id": "daily_login",
-            "title": "Log in",
-            "text": "Collect the daily login reward.",
+            "title": "Connexion",
+            "text": "Récupérer la récompense de connexion quotidienne.",
             "icon": "LotusFlower.png"
         },
         {
             "id": "daily_craft_forma",
-            "title": "Crafting (Forma)",
-            "text": "Start building a new Forma (and collect finished ones).",
+            "title": "Fonderie (Forma)",
+            "text": "Lancer la fabrication d'un nouveau Forma (et récupérer ceux qui sont terminés).",
             "icon": "IconBuild.png",
-            "location": "Base of Operations",
-            "terminal": "Foundry"
+            "location": "Base d'opérations",
+            "terminal": "Fonderie"
         },
         {
             "id": "daily_craft_other",
-            "title": "Crafting (Other)",
-            "text": "Craft other daily resources/items using reusable blueprints (check Foundry/companion app).",
+            "title": "Fonderie (Autres)",
+            "text": "Fabriquer d'autres ressources/objets quotidiens à l'aide de schémas réutilisables (vérifier la Fonderie / l'application compagnon).",
             "icon": "IconBuild.png",
-            "location": "Base of Operations",
-            "terminal": "Foundry"
+            "location": "Base d'opérations",
+            "terminal": "Fonderie"
         },
         {
             "id": "daily_first_win_bonus",
-            "title": "Daily First Win Bonus",
-            "text": "Get double base credit reward on your first mission.",
+            "title": "Bonus de première victoire quotidienne",
+            "text": "Obtenir le double des crédits de base lors de votre première mission.",
             "icon": "DoubleCreditEvent.png",
-            "location": "Base of Operations",
+            "location": "Base d'opérations",
             "terminal": "Navigation"
         },
         {
             "id": "daily_syndicate_gain",
-            "title": "Faction Syndicates",
-            "text": "Gain daily standing cap with your pledged Syndicate(s).",
+            "title": "Syndicats de faction",
+            "text": "Atteindre la limite quotidienne de réputation avec le(s) Syndicat(s) auquel(s) vous avez prêté allégeance.",
             "icon": "ReputationSmall.png",
-            "prereq": "Mastery Rank 3",
-            "info": "Gain affinity in any mission to increase faction standing"
+            "prereq": "Palier de Maîtrise 3",
+            "info": "Gagnez de l'Affinité dans n'importe quelle mission pour augmenter votre réputation de faction"
         },
         {
             "id": "daily_syndicate_spend",
-            "title": "Faction Syndicates",
-            "text": "If maxed on standing, spend it (Relic packs, Vosfor packs, etc.).",
+            "title": "Syndicats de faction",
+            "text": "Si votre réputation est au maximum, dépensez-la (Packs de Reliques, packs de Vosfor, etc.).",
             "icon": "ReputationSmall.png",
-            "location": "Base of Operations/Any Relay",
-            "terminal": "Syndicates",
-            "prereq": "Mastery Rank 3"
+            "location": "Base d'opérations / N'importe quel Relais",
+            "terminal": "Syndicats",
+            "prereq": "Palier de Maîtrise 3"
         },
         {
             "id": "daily_world_syndicate_parent",
-            "title": "World Syndicates",
-            "text": "Gain standing.",
+            "title": "Syndicats mondiaux",
+            "text": "Gagner de la réputation.",
             "icon": "ReputationSmall.png",
             "subtasks": [
                 {
                     "id": "daily_world_syndicate_simaris",
-                    "title": "Cephalon Simaris",
+                    "title": "Céphalon Simaris",
                     "icon": "syndicates/IconSimaris.png",
-                    "location": "Any Relay"
+                    "location": "N'importe quel Relais"
                 },
                 {
                     "id": "daily_world_syndicate_ostron",
-                    "title": "Ostron",
+                    "title": "Ostrons",
                     "icon": "syndicates/IconCetusElder.png",
-                    "location": "Cetus, Earth",
-                    "prereq": "Saya's Vigil"
+                    "location": "Cetus, Terre",
+                    "prereq": "La Veillée de Saya"
                 },
                 {
                     "id": "daily_world_syndicate_quills",
-                    "title": "The Quills",
+                    "title": "Les Plumes",
                     "icon": "syndicates/TheQuillsSigil.png",
-                    "location": "Cetus, Earth",
-                    "prereq": "The War Within"
+                    "location": "Cetus, Terre",
+                    "prereq": "La Guerre Intérieure"
                 },
                 {
                     "id": "daily_world_syndicate_solaris",
-                    "title": "Solaris United",
+                    "title": "Union Solaris",
                     "icon": "syndicates/SolarisUnited1.png",
-                    "location": "Fortuna, Venus",
-                    "prereq": "Vox Solaris (Quest)"
+                    "location": "Fortuna, Vénus",
+                    "prereq": "Vox Solaris (Quête)"
                 },
                 {
                     "id": "daily_world_syndicate_vox",
                     "title": "Vox Solaris",
                     "icon": "syndicates/IconSolaris.png",
-                    "location": "Fortuna, Venus",
-                    "prereq": "The War Within"
+                    "location": "Fortuna, Vénus",
+                    "prereq": "La Guerre Intérieure"
                 },
                 {
                     "id": "daily_world_syndicate_ventkids",
-                    "title": "Ventkids",
+                    "title": "Orphelins des Conduits",
                     "icon": "syndicates/FactionVentKidz.png",
-                    "location": "Fortuna, Venus",
-                    "prereq": "Vox Solaris (Quest)"
+                    "location": "Fortuna, Vénus",
+                    "prereq": "Vox Solaris (Quête)"
                 },
                 {
                     "id": "daily_world_syndicate_entrati",
                     "title": "Entrati",
                     "icon": "syndicates/IconEntrati.png",
                     "location": "Necralisk, Deimos",
-                    "prereq": "Heart of Deimos"
+                    "prereq": "Cœur de Deimos"
                 },
                 {
                     "id": "daily_world_syndicate_necraloid",
-                    "title": "Necraloid",
+                    "title": "Nécraloïde",
                     "icon": "syndicates/Loid.png",
                     "location": "Necralisk, Deimos",
-                    "prereq": "The War Within"
+                    "prereq": "La Guerre Intérieure"
                 },
                 {
                     "id": "daily_world_syndicate_holdfasts",
-                    "title": "The Holdfasts",
+                    "title": "Les Irréductibles",
                     "icon": "syndicates/TheHoldfastsIcon.png",
-                    "location": "Chrysalith, Zariman",
-                    "prereq": "Angels of the Zariman"
+                    "location": "Chrysalithe, Zariman",
+                    "prereq": "Les Anges du Zariman"
                 },
                 {
                     "id": "daily_world_syndicate_cavia",
                     "title": "Cavia",
                     "icon": "syndicates/FactionSigilCavia.png",
                     "location": "Sanctum Anatomica, Deimos",
-                    "prereq": "Whispers in the Walls"
+                    "prereq": "Murmures dans les Murs"
                 },
                 {
                     "id": "daily_world_syndicate_hex",
-                    "title": "The Hex",
+                    "title": "L'Hexagone",
                     "icon": "syndicates/HexIcon.png",
-                    "location": "Höllvania Central Mall",
-                    "prereq": "The Hex (Quest)"
+                    "location": "Centre commercial central d'Höllvanie",
+                    "prereq": "L'Hexagone (Quête)"
                 }
             ]
         },
         {
             "id": "daily_nightwave",
-            "title": "Nightwave",
-            "text": "Complete daily Nightwave acts.",
+            "title": "Ondes Nocturnes",
+            "text": "Terminer les actes quotidiens des Ondes Nocturnes.",
             "icon": "NightwaveIconSimple.png"
         },
         {
             "id": "daily_sortie",
             "title": "Sortie",
-            "text": "Complete the 3 daily Sortie missions.",
+            "text": "Terminer les 3 missions quotidiennes de la Sortie.",
             "icon": "Sortie.png",
-            "location": "Base of Operations",
+            "location": "Base d'opérations",
             "terminal": "Navigation",
-            "prereq": "The War Within",
+            "prereq": "La Guerre Intérieure",
             "ref": "2015-12-03T12:00:00-05:00",
             "observesDst": true
         },
         {
             "id": "daily_focus",
             "title": "Focus",
-            "text": "Max out daily Focus gain (e.g., via Sanctuary Onslaught).",
+            "text": "Atteindre la limite quotidienne de gain de Focus (par ex. via l'Assaut du Sanctuaire).",
             "icon": "FocusLensFocus.png",
-            "prereq": "The Second Dream"
+            "prereq": "Le Second Rêve"
         },
         {
             "id": "daily_steel_path",
-            "title": "Steel Path Incursions",
-            "text": "Complete daily Steel Path missions for Steel Essence.",
+            "title": "Incursions de la Route de l'Acier",
+            "text": "Terminer les missions quotidiennes de la Route de l'Acier pour obtenir de l'Essence d'Acier.",
             "icon": "SteelEssenceIcon.png",
-            "prereq": "Steel Path unlocked"
+            "prereq": "Route de l'Acier débloquée"
         },
         {
             "id": "daily_kim_parent",
             "title": "KIM",
-            "text": "complete daily chats with protoframes.",
-            "location": "Base of Operations",
-            "terminal": "POM-2 PC",
+            "text": "Terminer les discussions quotidiennes avec les Protoframes.",
+            "location": "Base d'opérations",
+            "terminal": "PC POM-2",
             "icon": "Computer.png",
             "subtasks": [
                 {
                     "id": "daily_kim_hex_parent",
-                    "title": "The Hex",
-                    "prereq": "The Hex (Quest)",
+                    "title": "L'Hexagone",
+                    "prereq": "L'Hexagone (Quête)",
                     "icon": "KIM/RetroPfpG.png",
                     "noIconFilter": true,
                     "subtasks": [
@@ -217,8 +217,8 @@
                 },
                 {
                     "id": "daily_kim_roundtable_parent",
-                    "title": "The Roundtable",
-                    "prereq": "The Hex (Quest) Finale",
+                    "title": "La Table Ronde",
+                    "prereq": "Finale de L'Hexagone (Quête)",
                     "icon": "KIM/RetroPfpM.png",
                     "noIconFilter": true,
                     "subtasks": [
@@ -227,29 +227,29 @@
                             "title": "Liminus_Star (Flare)",
                             "icon": "KIM/RetroPfpJ.png",
                             "noIconFilter": true,
-                            "prereq": "Rank 4 The Hex"
+                            "prereq": "Rang 4 L'Hexagone"
                         },
                         {
                             "id": "daily_kim_minerva_velimir",
                             "title": "MomToxicated &amp; PapaPolar (Minerva &amp; Velimir)",
                             "icon": "KIM/RetroPfpI.png",
                             "noIconFilter": true,
-                            "prereq": "Rank 5 The Hex"
+                            "prereq": "Rang 5 L'Hexagone"
                         },
                         {
                             "id": "daily_kim_kaya",
                             "title": "KOLTrial_5115 (Kaya)",
                             "icon": "KIM/RetroPfpH.png",
                             "noIconFilter": true,
-                            "prereq": "Rank 5 The Hex"
+                            "prereq": "Rang 5 L'Hexagone"
                         }
                     ]
                 },
                 {
                     "id": "daily_kim_devils_triad_parent",
-                    "title": "The Devil's Triad",
-                    "prereq": "The Old Peace",
-                    "icon" : "KIM/Tau_RetroPfpA.png",
+                    "title": "La Triade du Diable",
+                    "prereq": "La Vieille Paix",
+                    "icon": "KIM/Tau_RetroPfpA.png",
                     "noIconFilter": true,
                     "subtasks": [
                         {
@@ -269,14 +269,14 @@
                             "title": "Lyon",
                             "icon": "KIM/Tau_RetroPfpC.png",
                             "noIconFilter": true,
-                            "prereq": "\"Liked\" by Marie"
+                            "prereq": "« Apprécié » par Marie"
                         }
                     ]
                 },
                 {
                     "id": "daily_kim_fables",
-                    "title": "Fables &amp; Frontiers",
-                    "prereq": "\"Close\" with Amir",
+                    "title": "Fables &amp; Frontières",
+                    "prereq": "« Proche » avec Amir",
                     "icon": "KIM/FablesFrontiers_RetroPfpA.png",
                     "noIconFilter": true
                 }
@@ -284,35 +284,35 @@
         },
         {
             "id": "daily_vendors",
-            "title": "Vendors",
+            "title": "Vendeurs",
             "icon": "Market.png",
             "subtasks": [
                 {
                     "id": "daily_acrithis",
                     "title": "Acrithis",
-                    "text": "Check daily Arcane and Captura offering.",
+                    "text": "Vérifier les offres quotidiennes d'Arcanes et de Captura.",
                     "icon": "Acrithis.png",
-                    "location": "Duviri/Dormizone",
+                    "location": "Duviri / Dormizone",
                     "npc": "Acrithis",
-                    "prereq": "Drifter Intrinsics: Opportunity Rank 9 (for Arcanes)"
+                    "prereq": "Inhérences du Voyageur : Opportunité Rang 9 (pour les Arcanes)"
                 },
                 {
                     "id": "daily_ticker_crew",
                     "title": "Ticker",
-                    "text": "Check available railjack crew to hire.",
+                    "text": "Vérifier l'équipage Railjack disponible au recrutement.",
                     "icon": "IconCommand.png",
-                    "location": "Fortuna, Venus",
+                    "location": "Fortuna, Vénus",
                     "npc": "Ticker",
-                    "prereq": "Rising Tide &amp; Command Intrinsics 1"
+                    "prereq": "Marée Montante &amp; Inhérences de Commandement 1"
                 },
                 {
                     "id": "daily_marie",
                     "title": "Marie",
-                    "text": "Purchase Tektolyst mods, arcanes, and Perita/Descendia resources.",
+                    "text": "Acheter des mods Tektolyst, des arcanes et des ressources de Perita / Descendia.",
                     "icon": "Wisp.png",
                     "location": "La Cathédrale (Sanctum Anatomica, Deimos)",
                     "npc": "Marie",
-                    "prereq": "The Old Peace"
+                    "prereq": "La Vieille Paix"
                 }
             ]
         }
@@ -320,272 +320,272 @@
     "weekly": [
         {
             "id": "weekly_nightwave_complete",
-            "title": "Nightwave",
-            "text": "Complete relevant weekly Nightwave acts.",
+            "title": "Ondes Nocturnes",
+            "text": "Terminer les actes hebdomadaires pertinents des Ondes Nocturnes.",
             "icon": "NightwaveIconSimple.png"
         },
         {
             "id": "weekly_nightwave_spend",
-            "title": "Nightwave (Spend)",
-            "text": "Spend Nightwave credits if needed (Aura mods, Catalysts/Reactors, etc.).",
+            "title": "Ondes Nocturnes (Dépenses)",
+            "text": "Dépenser les jetons des Ondes Nocturnes si nécessaire (mods d'Aura, Catalyseurs/Réacteurs, etc.).",
             "icon": "NightwaveIconSimple.png"
         },
         {
             "id": "weekly_ayatan",
-            "title": "Ayatan Treasure Hunt",
-            "text": "Complete Maroo's weekly mission for an Ayatan Sculpture.",
+            "title": "Chasse au trésor Ayatan",
+            "text": "Terminer la mission hebdomadaire de Maroo pour obtenir une Sculpture Ayatan.",
             "icon": "Maroo.png",
-            "location": "Maroo's Bazaar, Mars",
+            "location": "Bazar de Maroo, Mars",
             "npc": "Maroo"
         },
         {
             "id": "weekly_clem",
-            "title": "Help Clem",
-            "text": "Help Clem with his weekly survival, or he will die.",
+            "title": "Aider Clem",
+            "text": "Aider Clem dans sa mission de survie hebdomadaire, sinon il mourra.",
             "icon": "HelpClem_.png",
-            "location": "Any Relay",
+            "location": "N'importe quel Relais",
             "npc": "Darvo",
-            "prereq": "A Man of Few Words"
+            "prereq": "Un Homme de Peu de Mots"
         },
         {
             "id": "weekly_kahl_garrison",
-            "title": "Break Narmer",
-            "text": "Complete Kahl's weekly mission for Stock.",
+            "title": "Briser Narmer",
+            "text": "Terminer la mission hebdomadaire de Kahl pour obtenir du Stock.",
             "icon": "GarrisonIcon.png",
-            "location": "Drifter's Camp, Earth",
+            "location": "Camp du Voyageur, Terre",
             "npc": "Kahl",
-            "prereq": "Veilbreaker"
+            "prereq": "Brise-Voile"
         },
         {
             "id": "weekly_archon_hunt",
-            "title": "Archon Hunt",
-            "text": "Complete the weekly Archon Hunt for a guaranteed Archon Shard.",
+            "title": "Chasse aux Archontes",
+            "text": "Terminer la Chasse aux Archontes hebdomadaire pour obtenir un Fragment d'Archonte garanti.",
             "icon": "IconNarmer.png",
-            "location": "Base of Operations",
+            "location": "Base d'opérations",
             "terminal": "Navigation",
-            "prereq": "The New War"
+            "prereq": "La Nouvelle Guerre"
         },
         {
             "id": "weekly_duviri_circuit",
-            "title": "Duviri Circuit (Normal)",
-            "text": "Check weekly Warframe options &amp; run Circuit if desired.",
+            "title": "Le Circuit de Duviri (Normal)",
+            "text": "Vérifier les Warframes hebdomadaires proposées &amp; faire le Circuit si souhaité.",
             "icon": "IconDuviriCategory256.png",
-            "location": "Base of Operations/Dormizone",
+            "location": "Base d'opérations / Dormizone",
             "terminal": "Navigation",
-            "prereq": "The Duviri Paradox"
+            "prereq": "Le Paradoxe Duviri"
         },
         {
             "id": "weekly_duviri_circuit_sp",
-            "title": "Duviri Circuit (Steel Path)",
-            "text": "Check weekly Incarnon Adapters &amp; run Circuit if desired.",
+            "title": "Le Circuit de Duviri (Route de l'Acier)",
+            "text": "Vérifier les Adaptateurs Incarnon hebdomadaires &amp; faire le Circuit si souhaité.",
             "icon": "IconDuviriCategory256.png",
-            "location": "Base of Operations/Dormizone",
+            "location": "Base d'opérations / Dormizone",
             "terminal": "Navigation",
-            "prereq": "Steel Path unlocked &amp; The Duviri Paradox"
+            "prereq": "Route de l'Acier débloquée &amp; Le Paradoxe Duviri"
         },
         {
             "id": "weekly_search_pulses",
-            "title": "Search Pulses",
-            "text": "Use 5 weekly search pulses on Netracells and Archimedeas.",
+            "title": "Impulsions de Recherche",
+            "text": "Utiliser les 5 impulsions de recherche hebdomadaires dans les Cellules de Netra et les Archimédées.",
             "icon": "MagnifyingGlassIcon.png",
             "subtasks": [
                 {
                     "id": "weekly_netracells",
-                    "title": "Netracells",
-                    "text": "Complete up to 5 weekly Netracell missions for Archon Shard chances.",
+                    "title": "Cellules de Netra",
+                    "text": "Terminer jusqu'à 5 missions hebdomadaires de Cellules de Netra pour tenter d'obtenir des Fragments d'Archonte.",
                     "icon": "NetraRequiemIcon.png",
                     "location": "Sanctum Anatomica, Deimos",
                     "npc": "Tagfer",
-                    "prereq": "Whispers in the Walls",
-                    "info": "Costs 1 Search Pulse per successful mission"
+                    "prereq": "Murmures dans les Murs",
+                    "info": "Coûte 1 Impulsion de Recherche par mission réussie"
                 },
                 {
                     "id": "weekly_eda",
-                    "title": "Elite Deep Archimedea",
-                    "text": "Attempt weekly Elite Deep Archimedea for high Archon Shard chances (very endgame).",
+                    "title": "Archimédée Profonde d'Élite",
+                    "text": "Tenter l'Archimédée Profonde d'Élite hebdomadaire pour de fortes chances d'obtenir des Fragments d'Archonte (contenu très avancé).",
                     "icon": "Necraloid.png",
                     "location": "Sanctum Anatomica, Deimos",
-                    "npc": "Necraloid",
-                    "prereq": "Rank 5 Cavia",
-                    "info": "Costs 2 Search Pulses to unlock for the week"
+                    "npc": "Nécraloïde",
+                    "prereq": "Rang 5 Cavia",
+                    "info": "Coûte 2 Impulsions de Recherche pour être débloquée pour la semaine"
                 },
                 {
                     "id": "weekly_eta",
-                    "title": "Elite Temporal Archimedea",
-                    "text": "Attempt weekly Elite Temporal Archimedea for high Archon Shard chances (very endgame).",
+                    "title": "Archimédée Temporelle d'Élite",
+                    "text": "Tenter l'Archimédée Temporelle d'Élite hebdomadaire pour de fortes chances d'obtenir des Fragments d'Archonte (contenu très avancé).",
                     "icon": "Kaya_.png",
-                    "location": "Höllvania Central Mall",
+                    "location": "Centre commercial central d'Höllvanie",
                     "npc": "Kaya Velasco",
-                    "prereq": "Rank 5 The Hex",
-                    "info": "Costs 2 Search Pulses to unlock for the week"
+                    "prereq": "Rang 5 L'Hexagone",
+                    "info": "Coûte 2 Impulsions de Recherche pour être débloquée pour la semaine"
                 }
             ]
         },
         {
             "id": "weekly_cryobells",
-            "title": "Cryobells",
-            "text": "Harvest 3 Cryobells from Yuvan Peak.",
+            "title": "Cryocloches",
+            "text": "Récolter 3 Cryocloches au Pic Yuvan.",
             "icon": "Melica.png",
-            "location": "Yuvan Peak, Earth",
-            "prereq": "Angels of the Zariman &amp; Whispers in the Walls",
-            "info": "Up to 6 Cryobells can be owned at a time"
+            "location": "Pic Yuvan, Terre",
+            "prereq": "Les Anges du Zariman &amp; Murmures dans les Murs",
+            "info": "Il est possible de posséder jusqu'à 6 Cryocloches à la fois"
         },
         {
             "id": "weekly_icebind",
-            "title": "The Icebind",
-            "text": "Spend Cryobells to run six-player Icebind missions.",
+            "title": "L'Étreinte Glacée",
+            "text": "Dépenser des Cryocloches pour lancer des missions Étreinte Glacée à six joueurs.",
             "icon": "Melica.png",
-            "location": "Yuvan Peak, Earth",
-            "npc": "Cephalon Melica",
-            "prereq": "Angels of the Zariman, Whispers in the Walls, &amp unlocked <span title=\"Elite Deep Archimedea\">EDA</span> or <span title=\"Elite Temporal Archimedea\">ETA</span>",
-            "info":"Costs 1 Cryobell per player per successful mission"
+            "location": "Pic Yuvan, Terre",
+            "npc": "Céphalon Melica",
+            "prereq": "Les Anges du Zariman, Murmures dans les Murs, &amp; <span title=\"Archimédée Profonde d'Élite\">APE</span> ou <span title=\"Archimédée Temporelle d'Élite\">ATE</span> débloquée",
+            "info": "Coûte 1 Cryocloche par joueur et par mission réussie"
         },
         {
             "id": "weekly_calendar",
-            "title": "1999 Calendar",
-            "text": "Complete weekly Calendar tasks.",
+            "title": "Calendrier 1999",
+            "text": "Terminer les tâches hebdomadaires du Calendrier.",
             "icon": "Computer.png",
-            "location": "Base of Operations",
-            "terminal": "POM-2 PC",
-            "prereq": "The Hex"
+            "location": "Base d'opérations",
+            "terminal": "PC POM-2",
+            "prereq": "L'Hexagone"
         },
         {
             "id": "weekly_invigorations",
             "title": "Helminth",
-            "text": "Use weekly Invigorations.",
+            "text": "Utiliser les Revigorations hebdomadaires.",
             "icon": "IconHelminth.png",
-            "location": "Base of Operations",
+            "location": "Base d'opérations",
             "npc": "Helminth",
-            "prereq": "Rank 5 Entrati"
+            "prereq": "Rang 5 Entrati"
         },
         {
             "id": "weekly_descendia",
-            "title": "The Descendia (Normal)",
-            "text": "Weekly Tower gamemode for various resources.",
+            "title": "La Descendia (Normal)",
+            "text": "Mode de jeu hebdomadaire de la Tour permettant d'obtenir diverses ressources.",
             "icon": "Heat_d.png",
-            "location": "Base of Operations or Sanctum Anatomica, Deimos",
-            "terminal": "Dark Refractory"
+            "location": "Base d'opérations ou Sanctum Anatomica, Deimos",
+            "terminal": "Réfractaire Sombre"
         },
         {
             "id": "weekly_descendia_sp",
-            "title": "The Descendia (Steel Path)",
-            "text": "Weekly Tower gamemode for various resources.",
+            "title": "La Descendia (Route de l'Acier)",
+            "text": "Mode de jeu hebdomadaire de la Tour permettant d'obtenir diverses ressources.",
             "icon": "Heat_d.png",
-            "location": "Base of Operations or Sanctum Anatomica, Deimos",
-            "terminal": "Dark Refractory"
+            "location": "Base d'opérations ou Sanctum Anatomica, Deimos",
+            "terminal": "Réfractaire Sombre"
         },
         {
             "id": "weekly_oops_all_eximus",
-            "title": "Oops! All Eximus!",
-            "text": "Exterminate Surge Eximus units for a Surge Eximus Specter Blueprint.",
+            "title": "Oups ! Que des Eximus !",
+            "text": "Exterminer des unités Eximus de Surcharge pour obtenir un Schéma de Spectre Eximus de Surcharge.",
             "icon": "AmirFAndFQuickAccess.png",
-            "location": "Höllvania Central Mall",
+            "location": "Centre commercial central d'Höllvanie",
             "npc": "Amir (Höllvandeim)",
-            "prereq": "Complete all 6 days of the Fables &amp; Frontiers KIM story"
+            "prereq": "Terminer les 6 jours de l'histoire KIM Fables &amp; Frontières"
         },
         {
             "id": "weekly_clan_initiative",
-            "title": "Clan Weekly Initiatives",
-            "text": "Earn rewards by playing with clan members.",
+            "title": "Initiatives hebdomadaires de Clan",
+            "text": "Gagner des récompenses en jouant avec des membres de votre clan.",
             "icon": "Friends.png",
-            "location": "Any Mission*",
+            "location": "N'importe quelle mission*",
             "terminal": "Menu &#x1F782; Communication &#x1F782; Clan",
-            "prereq": "Membership in a Clan"
+            "prereq": "Appartenir à un Clan"
         },
         {
             "id": "weekly_vendors",
-            "title": "Vendors",
+            "title": "Vendeurs",
             "icon": "Market.png",
             "subtasks": [
                 {
                     "id": "weekly_iron_wake",
                     "title": "Palladino",
-                    "text": "Trade Riven Slivers.",
+                    "text": "Échanger des Brisures Riven.",
                     "icon": "IconOmegaMod256.png",
-                    "location": "Iron Wake, Earth",
+                    "location": "Sillage de Fer, Terre",
                     "npc": "Palladino",
-                    "prereq": "The Chains of Harrow"
+                    "prereq": "Le Fardeau de Harrow"
                 },
                 {
                     "id": "weekly_yonta",
-                    "title": "Archimedean Yonta",
-                    "text": "Buy weekly Kuva with Voidplumes.",
+                    "title": "Archimédienne Yonta",
+                    "text": "Acheter le Kuva hebdomadaire avec des Plumes du Néant.",
                     "icon": "Yonta.png",
-                    "location": "Chrysalith, Zariman",
+                    "location": "Chrysalithe, Zariman",
                     "npc": "Yonta",
-                    "prereq": "Angels of the Zariman"
+                    "prereq": "Les Anges du Zariman"
                 },
                 {
                     "id": "weekly_acrithis",
                     "title": "Acrithis",
-                    "text": "Check wares and spend Pathos Clamps if desired (Catalysts/Reactors recommended if needed). Buy Kuva with Scuttler Husks.",
+                    "text": "Vérifier les marchandises et dépenser des Pinces de Pathos si souhaité (Catalyseurs/Réacteurs recommandés si besoin). Acheter du Kuva avec des Carapaces de Rampant.",
                     "icon": "Acrithis.png",
-                    "location": "Duviri/Dormizone",
+                    "location": "Duviri / Dormizone",
                     "npc": "Acrithis",
-                    "prereq": "The Duviri Paradox"
+                    "prereq": "Le Paradoxe Duviri"
                 },
                 {
                     "id": "weekly_teshin",
-                    "title": "Teshin (Steel Path)",
-                    "text": "Check Teshin's Steel Essence shop (especially for Umbra Forma rotation every 8 weeks).",
+                    "title": "Teshin (Route de l'Acier)",
+                    "text": "Vérifier la boutique d'Essence d'Acier de Teshin (en particulier pour la rotation du Forma Umbra toutes les 8 semaines).",
                     "icon": "SteelEssenceIcon.png",
-                    "location": "Any Relay",
+                    "location": "N'importe quel Relais",
                     "npc": "Teshin",
-                    "prereq": "Steel Path unlocked"
+                    "prereq": "Route de l'Acier débloquée"
                 },
                 {
                     "id": "weekly_bird3",
-                    "title": "Bird 3",
-                    "text": "Buy the weekly Archon Shard for 30k Cavia Standing.",
+                    "title": "Oiseau-3",
+                    "text": "Acheter le Fragment d'Archonte hebdomadaire pour 30 000 de réputation Cavia.",
                     "icon": "Bird3.png",
                     "location": "Sanctum Anatomica, Deimos",
-                    "npc": "Bird 3",
-                    "prereq": "Rank 5 Cavia"
+                    "npc": "Oiseau-3",
+                    "prereq": "Rang 5 Cavia"
                 },
                 {
                     "id": "weekly_kaya",
                     "title": "Kaya",
-                    "text": "Trade Pix Chips for Arcanes.",
+                    "text": "Échanger des Jetons Pix contre des Arcanes.",
                     "icon": "Kaya_.png",
-                    "location": "Höllvania Central Mall",
+                    "location": "Centre commercial central d'Höllvanie",
                     "npc": "Kaya Velasco",
-                    "prereq": "Elite Temporal Archimedea"
+                    "prereq": "Archimédée Temporelle d'Élite"
                 },
                 {
                     "id": "weekly_nightcap",
                     "title": "Nightcap",
-                    "text": "Trade Fergolyte for Kuva and Ayatan Sculpture.",
+                    "text": "Échanger de la Fergolyte contre du Kuva et une Sculpture Ayatan.",
                     "icon": "MysteryShroom256_d.png",
-                    "location": "Fortuna, Venus",
+                    "location": "Fortuna, Vénus",
                     "npc": "Nightcap",
-                    "prereq": "The New War"
+                    "prereq": "La Nouvelle Guerre"
                 },
                 {
                     "id": "weekly_zorba",
                     "title": "Aspirant Zorba",
-                    "text": "Trade Atramentum for Kuva.",
+                    "text": "Échanger de l'Atramentum contre du Kuva.",
                     "icon": "ZorbaQuickAccessIcon.png",
-                    "location": "Any Relay",
+                    "location": "N'importe quel Relais",
                     "npc": "Aspirant Zorba",
-                    "prereq": "The Chains of Harrow"
+                    "prereq": "Le Fardeau de Harrow"
                 },
                 {
                     "id": "weekly_hunhow",
                     "title": "Hunhow",
-                    "text": "Trade Emerald &amp; Crimson Talents for Kuva.",
+                    "text": "Échanger des Talents Émeraude &amp; Pourpre contre du Kuva.",
                     "icon": "Hunhow.png",
-                    "location": "Pontis Tower, Uranus",
+                    "location": "Tour Pontis, Uranus",
                     "npc": "Hunhow",
-                    "prereq": "Jade Shadows: Constellations"
+                    "prereq": "Les Ombres de Jade : Constellations"
                 },
                 {
                     "id": "weekly_melica",
-                    "title": "Cephalon Melica",
-                    "text": "Trade Entropic Kuva for Kuva.",
+                    "title": "Céphalon Melica",
+                    "text": "Échanger du Kuva Entropique contre du Kuva.",
                     "icon": "Melica.png",
-                    "location": "Yuvan Peak, Earth",
-                    "npc": "Cephalon Melica",
-                    "prereq": "Angels of the Zariman &amp; Whispers in the Walls"
+                    "location": "Pic Yuvan, Terre",
+                    "npc": "Céphalon Melica",
+                    "prereq": "Les Anges du Zariman &amp; Murmures dans les Murs"
                 }
             ]
         }
@@ -594,9 +594,9 @@
         {
             "id": "other_baro",
             "title": "Baro Ki'Teer",
-            "text": "Check Baro Ki'Teer's inventory and purchase desired items with Ducats (trade Prime parts for Ducats).",
+            "text": "Vérifier l'inventaire de Baro Ki'Teer et acheter les objets souhaités avec des Ducats (échanger des parties Prime contre des Ducats).",
             "icon": "IconPrimeParts.png",
-            "location": "Relay with Symbol",
+            "location": "Relais avec symbole",
             "npc": "Baro Ki'Teer",
             "period": "14d",
             "duration": "48h",
@@ -605,53 +605,53 @@
         },
         {
             "id": "other_grandmother_tokens",
-            "title": "Mend the Family",
-            "text": "Purchase Family Tokens from Grandmother.",
+            "title": "Réparer la Famille",
+            "text": "Acheter des Jetons de la Famille auprès de Grand-Mère.",
             "icon": "syndicates/IconEntrati.png",
             "location": "Necralisk, Deimos",
-            "prereq": "Heart of Deimos",
+            "prereq": "Cœur de Deimos",
             "period": "8h",
             "ref": "2020-11-19"
         },
         {
             "id": "other_yonta_voidplumes",
-            "title": "Trade for Voidplumes",
+            "title": "Échanger contre des Plumes du Néant",
             "icon": "Yonta.png",
-            "location": "Chrysalith, Zariman",
+            "location": "Chrysalithe, Zariman",
             "npc": "Yonta",
-            "prereq": "Angels of the Zariman",
+            "prereq": "Les Anges du Zariman",
             "period": "8h",
             "ref": "2022-04-27"
         },
         {
             "id": "other_loid_voca",
-            "title": "Trade for Voca",
+            "title": "Échanger contre des Vocas",
             "icon": "MiniMapCaviaVendor_.png",
             "location": "Sanctum Anatomica, Deimos",
             "npc": "Loid",
-            "prereq": "Whispers in the Walls",
+            "prereq": "Murmures dans les Murs",
             "period": "8h",
             "ref": "2023-12-13"
         },
         {
             "id": "other_glast",
-            "title": "Tenet Weapons",
-            "text": "Check Ergo Glast's shop for good valence bonuses.",
+            "title": "Armes à Principe",
+            "text": "Vérifier la boutique d'Ergo Glast pour de bons bonus de valence.",
             "icon": "ErgoGlast.png",
-            "location": "Any Relay",
+            "location": "N'importe quel Relais",
             "npc": "Ergo Glast",
-            "prereq": "The Archwing + Mastery Rank 14",
+            "prereq": "L'Archwing + Palier de Maîtrise 14",
             "period": "4d",
             "ref": "2021-07-08"
         },
         {
             "id": "other_eleanor",
-            "title": "Coda Weapons",
-            "text": "Check Eleanor's shop for good valence bonuses.",
+            "title": "Armes Coda",
+            "text": "Vérifier la boutique d'Eleanor pour de bons bonus de valence.",
             "icon": "Nyx.png",
-            "location": "Höllvania Central Mall",
+            "location": "Centre commercial central d'Höllvanie",
             "npc": "Eleanor Nightingale",
-            "prereq": "The Hex (Quest)",
+            "prereq": "L'Hexagone (Quête)",
             "period": "4d",
             "ref": "2025-03-18"
         }
