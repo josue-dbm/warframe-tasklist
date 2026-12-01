@@ -126,7 +126,7 @@
                     "id": "daily_world_syndicate_hex",
                     "title": "L'Hexagone",
                     "icon": "syndicates/HexIcon.png",
-                    "location": "Centre commercial central d'Höllvanie",
+                    "location": "Centre Commercial Höllvanien",
                     "prereq": "L'Hexagone (Quête)"
                 }
             ]
@@ -414,7 +414,7 @@
                     "title": "Archimédée Temporelle d'Élite",
                     "text": "Tenter l'Archimédée Temporelle d'Élite hebdomadaire pour de fortes chances d'obtenir des Fragments d'Archonte (contenu très avancé).",
                     "icon": "Kaya_.png",
-                    "location": "Centre commercial central d'Höllvanie",
+                    "location": "Centre Commercial Höllvanien",
                     "npc": "Kaya Velasco",
                     "prereq": "Rang 5 L'Hexagone",
                     "info": "Coûte 2 Impulsions de Recherche pour être débloquée pour la semaine"
@@ -423,22 +423,22 @@
         },
         {
             "id": "weekly_cryobells",
-            "title": "Cryocloches",
-            "text": "Récolter 3 Cryocloches au Pic Yuvan.",
+            "title": "Cloches de glace",
+            "text": "Récolter 3 Cloches de glace au Pic Yuvan.",
             "icon": "Melica.png",
             "location": "Pic Yuvan, Terre",
             "prereq": "Les Anges du Zariman &amp; Murmures dans les Murs",
-            "info": "Il est possible de posséder jusqu'à 6 Cryocloches à la fois"
+            "info": "Il est possible de posséder jusqu'à 6 Cloches de glace à la fois"
         },
         {
             "id": "weekly_icebind",
-            "title": "L'Étreinte Glacée",
-            "text": "Dépenser des Cryocloches pour lancer des missions Étreinte Glacée à six joueurs.",
+            "title": "Le Pacte de Glace",
+            "text": "Dépenser des Cloches de glace pour lancer des missions Le Pacte de Glace à six joueurs.",
             "icon": "Melica.png",
             "location": "Pic Yuvan, Terre",
             "npc": "Céphalon Melica",
             "prereq": "Les Anges du Zariman, Murmures dans les Murs, &amp; <span title=\"Archimédée Profonde d'Élite\">APE</span> ou <span title=\"Archimédée Temporelle d'Élite\">ATE</span> débloquée",
-            "info": "Coûte 1 Cryocloche par joueur et par mission réussie"
+            "info": "Coûte 1 Cloche de glace par joueur et par mission réussie"
         },
         {
             "id": "weekly_calendar",
@@ -452,7 +452,7 @@
         {
             "id": "weekly_invigorations",
             "title": "Helminth",
-            "text": "Utiliser les Revigorations hebdomadaires.",
+            "text": "Utiliser les Dynamisations hebdomadaires.",
             "icon": "IconHelminth.png",
             "location": "Base d'opérations",
             "npc": "Helminth",
@@ -464,7 +464,7 @@
             "text": "Mode de jeu hebdomadaire de la Tour permettant d'obtenir diverses ressources.",
             "icon": "Heat_d.png",
             "location": "Base d'opérations ou Sanctum Anatomica, Deimos",
-            "terminal": "Réfractaire Sombre"
+            "terminal": "Ténèbres Réfractaires"
         },
         {
             "id": "weekly_descendia_sp",
@@ -472,14 +472,14 @@
             "text": "Mode de jeu hebdomadaire de la Tour permettant d'obtenir diverses ressources.",
             "icon": "Heat_d.png",
             "location": "Base d'opérations ou Sanctum Anatomica, Deimos",
-            "terminal": "Réfractaire Sombre"
+            "terminal": "Ténèbres Réfractaires"
         },
         {
             "id": "weekly_oops_all_eximus",
             "title": "Oups ! Que des Eximus !",
             "text": "Exterminer des unités Eximus de Surcharge pour obtenir un Schéma de Spectre Eximus de Surcharge.",
             "icon": "AmirFAndFQuickAccess.png",
-            "location": "Centre commercial central d'Höllvanie",
+            "location": "Centre Commercial Höllvanien",
             "npc": "Amir (Höllvandeim)",
             "prereq": "Terminer les 6 jours de l'histoire KIM Fables &amp; Frontières"
         },
@@ -502,7 +502,7 @@
                     "title": "Palladino",
                     "text": "Échanger des Brisures Riven.",
                     "icon": "IconOmegaMod256.png",
-                    "location": "Sillage de Fer, Terre",
+                    "location": "Iron Wake, Terre",
                     "npc": "Palladino",
                     "prereq": "Le Fardeau de Harrow"
                 },
@@ -518,7 +518,7 @@
                 {
                     "id": "weekly_acrithis",
                     "title": "Acrithis",
-                    "text": "Vérifier les marchandises et dépenser des Pinces de Pathos si souhaité (Catalyseurs/Réacteurs recommandés si besoin). Acheter du Kuva avec des Carapaces de Rampant.",
+                    "text": "Vérifier les marchandises et dépenser des Pinces de Pathos si souhaité (Catalyseurs/Réacteurs recommandés si besoin). Acheter du Kuva avec des Carapaces d'Écumeuse.",
                     "icon": "Acrithis.png",
                     "location": "Duviri / Dormizone",
                     "npc": "Acrithis",
@@ -547,14 +547,14 @@
                     "title": "Kaya",
                     "text": "Échanger des Jetons Pix contre des Arcanes.",
                     "icon": "Kaya_.png",
-                    "location": "Centre commercial central d'Höllvanie",
+                    "location": "Centre Commercial Höllvanien",
                     "npc": "Kaya Velasco",
                     "prereq": "Archimédée Temporelle d'Élite"
                 },
                 {
                     "id": "weekly_nightcap",
                     "title": "Nightcap",
-                    "text": "Échanger de la Fergolyte contre du Kuva et une Sculpture Ayatan.",
+                    "text": "Échanger du Fergolyte contre du Kuva et une Sculpture Ayatan.",
                     "icon": "MysteryShroom256_d.png",
                     "location": "Fortuna, Vénus",
                     "npc": "Nightcap",
@@ -649,7 +649,7 @@
             "title": "Armes Coda",
             "text": "Vérifier la boutique d'Eleanor pour de bons bonus de valence.",
             "icon": "Nyx.png",
-            "location": "Centre commercial central d'Höllvanie",
+            "location": "Centre Commercial Höllvanien",
             "npc": "Eleanor Nightingale",
             "prereq": "L'Hexagone (Quête)",
             "period": "4d",
